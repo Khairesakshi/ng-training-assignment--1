@@ -1,0 +1,175 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #e0f7fa, #f1f8ff);
+}
+
+
+.container {
+  width: 95%;
+  max-width: 1100px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+h2, h3 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+
+.add-btn {
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #66bb6a, #388e3c);
+}
+
+
+.search {
+  padding: 8px 12px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: #42a5f5;
+  box-shadow: 0 0 5px rgba(66,165,245,0.5);
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: linear-gradient(135deg, #2196f3, #1565c0);
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tbody tr:hover {
+  background: #e3f2fd;
+}
+
+
+td:nth-child(2) {
+  font-weight: bold;
+}
+
+td:nth-child(2):contains("Completed") {
+  color: rgb(160, 54, 126);
+}
+
+
+td:nth-child(4) {
+  font-weight: bold;
+}
+
+td:nth-child(4)::before {
+  content: "● ";
+}
+
+td:nth-child(4):has(:contains("High")) {
+  color: rgb(60, 56, 56);
+}
+
+
+button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+
+
+button.delete {
+  background: linear-gradient(135deg, #e53935, #b71c1c);
+  color: white;
+}
+
+button:not(.delete) {
+  background: linear-gradient(135deg, #ae3157, #a1346e);
+  color: white;
+}
+
+
+.form-panel {
+  width: 420px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.form-panel label {
+  font-weight: 600;
+  color: #37474f;
+}
+
+.form-panel input,
+.form-panel select,
+.form-panel textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-panel input:focus,
+.form-panel select:focus,
+.form-panel textarea:focus {
+  border-color: #42a5f5;
+  outline: none;
+  box-shadow: 0 0 6px rgba(66,165,245,0.4);
+}
+
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.form-buttons button {
+  width: 48%;
+  padding: 10px;
+}
+
+.form-buttons .cancel {
+  background: linear-gradient(135deg, #9e9e9e, #616161);
+  color: white;
+}
+

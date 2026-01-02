@@ -1,0 +1,8 @@
+src/
+ └── app/
+     ├── app.component.ts
+     ├── task.model.ts      
+     ├── task-form/
+     │    └── task-form.component.ts
+     ├── task-list/
+     │    └── task-list.component.ts
